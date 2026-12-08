@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Precision Ear Care Services | Bedside Senior Ear Hygiene</title>
+<style>
+  :root {
+    --navy: #0F2C4C;
+    --navy-dark: #091D34;
+    --teal: #0D7A87;
+    --teal-light: #E8F4F6;
+    --bg: #F8FAFC;
+    --text: #1E293B;
+    --muted: #64748B;
+    --border: #E2E8F0;
+    --white: #FFFFFF;
+    --green: #0F766E;
+    --green-bg: #ECFDF5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: inherit; text-decoration: none; }
+  .container { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+  header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    gap: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo-badge {
+    width: 40px; height: 40px; border-radius: 10px;
+    background: var(--navy); color: var(--white);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 16px; letter-spacing: 0.5px;
+  }
+  .brand-title { font-size: 16px; font-weight: 800; color: var(--navy); line-height: 1.15; }
+  .brand-sub { font-size: 10px; font-weight: 700; color: var(--teal); letter-spacing: 1.1px; text-transform: uppercase; }
+  .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; color: var(--navy); }
+  .nav-cta {
+    background: var(--navy); color: var(--white);
+    padding: 9px 16px; border-radius: 7px; font-size: 13px; font-weight: 700;
+  }
+  .nav-cta:hover { background: var(--teal); }
+
+  .hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 65%, #16446E 100%);
+    color: var(--white);
+    padding: 64px 0 58px;
+  }
+  .pill {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.22);
+    color: #99F6E4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: 38px;
+    line-height: 1.18;
+    font-weight: 800;
+    max-width: 780px;
+    margin-bottom: 16px;
+  }
+  .hero p {
+    font-size: 17px;
+    color: #CBD5E1;
+    max-width: 700px;
+    margin-bottom: 28px;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn-primary {
+    background: var(--teal); color: var(--white);
+    padding: 13px 22px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    display: inline-block;
+  }
+  .btn-secondary {
+    background: rgba(255,255,255,0.1); color: var(--white);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 13px 22px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    display: inline-block;
+  }
+
+  .trust-strip {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 0;
+  }
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .trust-item span { color: var(--teal); margin-right: 6px; }
+
+  section { padding: 56px 0; }
+  .section-label {
+    font-size: 11px; font-weight: 800; color: var(--teal);
+    text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 6px;
+  }
+  h2 { font-size: 28px; color: var(--navy); font-weight: 800; margin-bottom: 10px; }
+  .section-desc { color: var(--muted); max-width: 680px; margin-bottom: 30px; font-size: 15px; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+  }
+  .step-num {
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--teal-light); color: var(--teal);
+    font-weight: 800; font-size: 13px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+  }
+  .card h3 { font-size: 17px; color: var(--navy); margin-bottom: 8px; }
+  .card p { font-size: 14px; color: #475569; }
+
+  .split-bg { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+  .track-card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    background: var(--bg);
+  }
+  .track-card.facility { border-top: 4px solid var(--navy); }
+  .track-card.family { border-top: 4px solid var(--teal); }
+  .price-tag {
+    display: inline-block;
+    background: var(--green-bg);
+    color: var(--green);
+    font-weight: 800;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+  .track-card h3 { font-size: 21px; color: var(--navy); margin-bottom: 10px; }
+  .track-card ul { list-style: none; margin: 16px 0 22px; }
+  .track-card li {
+    font-size: 14px; color: #334155;
+    padding-left: 20px; position: relative; margin-bottom: 10px;
+  }
+  .track-card li::before {
+    content: "\2713"; position: absolute; left: 0; color: var(--teal); font-weight: 800;
+  }
+
+  .form-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 30px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .tabs { display: flex; gap: 10px; margin-bottom: 22px; flex-wrap: wrap; }
+  .tab-btn {
+    padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--navy); font-weight: 700; font-size: 13.5px; cursor: pointer;
+  }
+  .tab-btn.active { background: var(--navy); color: var(--white); border-color: var(--navy); }
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+  label { font-size: 12.5px; font-weight: 700; color: var(--navy); }
+  input, select, textarea {
+    padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 7px;
+    font-size: 14px; font-family: inherit; background: var(--white);
+  }
+  .submit-btn {
+    background: var(--teal); color: var(--white); border: none;
+    padding: 13px 22px; border-radius: 8px; font-size: 14.5px; font-weight: 700;
+    cursor: pointer; width: 100%;
+  }
+  .submit-btn:hover { background: var(--navy); }
+  .note-box {
+    background: var(--teal-light); border-left: 3px solid var(--teal);
+    padding: 10px 14px; font-size: 12.5px; color: var(--navy);
+    border-radius: 6px; margin-bottom: 16px;
+  }
+
+  footer {
+    background: var(--navy-dark);
+    color: #94A3B8;
+    padding: 36px 0;
+    font-size: 13px;
+  }
+  .footer-flex {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; align-items: center;
+  }
+  .footer-brand { color: var(--white); font-weight: 800; font-size: 15px; }
+
+  @media (max-width: 640px) {
+    .hero h1 { font-size: 28px; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo-badge">PE</div>
+      <div>
+        <div class="brand-title">PRECISION EAR CARE SERVICES</div>
+        <div class="brand-sub">Clinical Ear Hygiene &amp; Wellness</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#facilities">For Facilities</a>
+      <a href="#families">For Families</a>
+      <a href="#contact" class="nav-cta">Schedule / Enroll</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="pill">Now Scheduling Founding Regional Partners &mdash; AL &amp; GA</div>
+    <h1>Turnkey Bedside Ear Hygiene &amp; Cerumen Management for Senior Living Communities</h1>
+    <p>
+      Licensed nurse clinicians bring FDA 510(k)-cleared automated micro-irrigation directly to your residents' bedsides&mdash;improving hearing clarity, supporting fall prevention, and adding zero workload to your nursing staff.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" onclick="switchTab('facility')" class="btn-primary">Partner Your Facility ($0 Cost)</a>
+      <a href="#contact" onclick="switchTab('family')" class="btn-secondary">Enroll a Loved One ($85 Flat)</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-grid">
+    <div class="trust-item"><span>&#10003;</span>FDA 510(k)-Cleared OtoSet&reg; System</div>
+    <div class="trust-item"><span>&#10003;</span>Licensed Nurse Clinicians (LPNs/RNs)</div>
+    <div class="trust-item"><span>&#10003;</span>$0 Cost &amp; $0 Rent to Partner Facilities</div>
+    <div class="trust-item"><span>&#10003;</span>100% Single-Use Disposable Tips</div>
+  </div>
+</div>
+
+<section id="how-it-works">
+  <div class="container">
+    <div class="section-label">Standardized Clinical Protocol</div>
+    <h2>Safe, Gentle 3-Step Bedside Care</h2>
+    <p class="section-desc">
+      Up to two-thirds of senior living residents experience impacted earwax&mdash;leading to sudden hearing loss, hearing-aid feedback, dizziness, and social withdrawal. Our self-contained mobile cart resolves blockages cleanly in minutes.
+    </p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="step-num">1</div>
+        <h3>Digital Otoscope Pre-Screening</h3>
+        <p>
+          Before any cleaning begins, our licensed nurse performs a visual canal assessment to verify eardrum integrity and screen out contraindications under physician-authored standing orders.
+        </p>
+      </div>
+      <div class="card">
+        <div class="step-num">2</div>
+        <h3>35-Second Automated OtoSet&reg; Cycle</h3>
+        <p>
+          The wearable headset directs warm, temperature-controlled irrigation along the ear canal walls with simultaneous micro-suction&mdash;evacuating wax cleanly into sealed, single-use cartridges.
+        </p>
+      </div>
+      <div class="card">
+        <div class="step-num">3</div>
+        <h3>5-Second EHR &amp; Family Summary</h3>
+        <p>
+          We deliver a standardized 1-page charting insert for instant facility EHR upload alongside before-and-after digital otoscope imaging for the resident's authorized family contact.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="split-bg">
+  <div class="container grid-2">
+    <div id="facilities" class="track-card facility">
+      <div class="price-tag">$0 Cost to Facility Treasury</div>
+      <h3>For Senior Living &amp; Nursing Leadership</h3>
+      <p style="font-size:14px; color:#475569;">
+        Designed for Assisted Living, Memory Care, and Skilled Nursing communities seeking a turnkey wellness amenity without staff burden.
+      </p>
+      <ul>
+        <li><strong>Zero Staff Labor Strain:</strong> Our LPNs/RNs handle bedside care, sanitation, and single-use waste removal during non-disruptive Care Blocks (9:30 AM &ndash; 3:30 PM).</li>
+        <li><strong>Supports Hearing &amp; Fall Prevention:</strong> Clears wax blockages that impair balance, hearing-aid performance, and resident engagement.</li>
+        <li><strong>Cognitive Dignity &amp; Right of Refusal:</strong> Strict nurse clearance gates and immediate stop-work rules if any resident declines care.</li>
+        <li><strong>Flexible Program Options:</strong> Available at $0 facility cost via direct family billing, or as a facility-sponsored monthly amenity block.</li>
+      </ul>
+      <a href="#contact" onclick="switchTab('facility')" class="btn-primary" style="background:#0F2C4C;">Request a Facility Care Block</a>
+    </div>
+
+    <div id="families" class="track-card family">
+      <div class="price-tag">$85.00 Flat Wellness Fee &mdash; Charged Only If Completed</div>
+      <h3>For Residents &amp; Family POA Contacts</h3>
+      <p style="font-size:14px; color:#475569;">
+        Skip stressful off-site clinic transportation and uncomfortable manual ear syringing with gentle, on-site nurse care.
+      </p>
+      <ul>
+        <li><strong>Bedside Comfort &amp; Convenience:</strong> Performed right in your loved one's community during scheduled on-site care days.</li>
+        <li><strong>Before &amp; After Visual Report:</strong> Receive digital otoscope images and a plain-language care summary after every completed session.</li>
+        <li><strong>No Upfront Charge Guarantee:</strong> Cards are authorized at enrollment and <strong>only charged $85.00 once the cleaning is completed</strong>.</li>
+        <li><strong>$0 Charged If Declined or Deferred:</strong> If our nurse spots a contraindication or your loved one declines care that day, you are charged $0.</li>
+      </ul>
+      <a href="#contact" onclick="switchTab('family')" class="btn-primary">Enroll a Resident Online</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-label" style="text-align:center;">Get Started</div>
+    <h2 style="text-align:center;">Schedule a Facility Care Block or Enroll a Resident</h2>
+    <p class="section-desc" style="text-align:center; margin:0 auto 28px;">
+      Select your inquiry type below or call our regional coordination desk directly at <strong>(205) 902-2079</strong>.
+    </p>
+
+    <div class="form-box">
+      <div class="tabs">
+        <button type="button" id="tab-facility" class="tab-btn active" onclick="switchTab('facility')">Facility Leadership Inquiry</button>
+        <button type="button" id="tab-family" class="tab-btn" onclick="switchTab('family')">Family / POA Resident Enrollment</button>
+      </div>
+
+      <div id="form-note" class="note-box">
+        <strong>For Executive Directors &amp; Directors of Nursing:</strong> Reserve a winter/Q1 Care Block for your community at $0 facility cost.
+      </div>
+
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-grid">
+          <div class="field">
+            <label id="lbl-name">Your Full Name &amp; Title</label>
+            <input type="text" id="inp-name" required placeholder="e.g., Jane Smith, Director of Nursing" />
+          </div>
+          <div class="field">
+            <label id="lbl-org">Senior Living Community Name</label>
+            <input type="text" id="inp-org" required placeholder="e.g., The Ridge at Meadowbrook" />
+          </div>
+          <div class="field">
+            <label>Email Address</label>
+            <input type="email" id="inp-email" required placeholder="name@example.com" />
+          </div>
+          <div class="field">
+            <label>Phone Number</label>
+            <input type="tel" id="inp-phone" required placeholder="(205) 555-0199" />
+          </div>
+        </div>
+        <div class="field">
+          <label id="lbl-notes">Preferred Care Block Window or Resident Notes</label>
+          <textarea id="inp-notes" rows="3" placeholder="Tell us your community city/state, approximate resident count, or preferred outreach dates..."></textarea>
+        </div>
+        <button type="submit" id="submit-text" class="submit-btn">Send Facility Inquiry to Precision Ear Care</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-flex">
+    <div>
+      <div class="footer-brand">Precision Ear Care Services</div>
+      <div>Operated by JetStream Wellness LLC &bull; Serving Alabama &amp; Georgia Senior Living Communities</div>
+    </div>
+    <div style="text-align:right;">
+      <div><strong>Phone:</strong> (205) 902-2079 &nbsp;|&nbsp; <strong>Email:</strong> info@precisionearcare.com</div>
+      <div style="font-size:11.5px; margin-top:4px;">Non-invasive preventative ear hygiene under licensed nurse protocols. Does not replace primary medical or ENT evaluation.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  let currentMode = 'facility';
+  function switchTab(mode) {
+    currentMode = mode;
+    document.getElementById('tab-facility').classList.toggle('active', mode === 'facility');
+    document.getElementById('tab-family').classList.toggle('active', mode === 'family');
+    if (mode === 'facility') {
+      document.getElementById('form-note').innerHTML = '<strong>For Executive Directors &amp; Directors of Nursing:</strong> Reserve a winter/Q1 Care Block for your community at $0 facility cost.';
+      document.getElementById('lbl-name').textContent = 'Your Full Name & Title';
+      document.getElementById('inp-name').placeholder = 'e.g., Jane Smith, Director of Nursing';
+      document.getElementById('lbl-org').textContent = 'Senior Living Community Name';
+      document.getElementById('submit-text').textContent = 'Send Facility Inquiry to Precision Ear Care';
+    } else {
+      document.getElementById('form-note').innerHTML = '<strong>For Families &amp; POAs:</strong> Request enrollment for the next scheduled Care Block ($85.00 flat fee &mdash; charged only upon successful completion).';
+      document.getElementById('lbl-name').textContent = 'Family Member / POA Name';
+      document.getElementById('inp-name').placeholder = 'e.g., Michael Johnson (Son / POA)';
+      document.getElementById('lbl-org').textContent = 'Resident Name & Community';
+      document.getElementById('submit-text').textContent = 'Submit Resident Enrollment Request';
+    }
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const name = document.getElementById('inp-name').value;
+    const org = document.getElementById('inp-org').value;
+    const email = document.getElementById('inp-email').value;
+    const phone = document.getElementById('inp-phone').value;
+    const notes = document.getElementById('inp-notes').value;
+    const subject = encodeURIComponent(
+      (currentMode === 'facility' ? 'Facility Care Block Inquiry: ' : 'Resident Enrollment Request: ') + org
+    );
+    const body = encodeURIComponent(
+      'Inquiry Type: ' + (currentMode === 'facility' ? 'Senior Living Facility Partner' : 'Family / POA Resident Enrollment') + '\n' +
+      'Contact Name: ' + name + '\n' +
+      'Community / Resident: ' + org + '\n' +
+      'Email: ' + email + '\n' +
+      'Phone: ' + phone + '\n' +
+      'Notes: ' + notes
+    );
+    window.location.href = 'mailto:info@precisionearcare.com?subject=' + subject + '&body=' + body;
+  }
+</script>
+</body>
+</html>
